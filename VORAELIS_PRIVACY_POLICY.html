@@ -20,11 +20,11 @@
 
 <h1>Voraelis Privacy Policy</h1>
 
-<p><strong>Effective date:</strong> 28 December 2026<br>
+<p><strong>Effective date:</strong> 1 January 2027<br>
 <strong>Publisher:</strong> MACLEPRO INC ("we", "us")<br>
 <strong>Applies to:</strong> the Voraelis game for Android (package <code>com.foursagez.voraelis</code>), for iOS and iPadOS (bundle <code>com.foursagez.voraelis</code>), and the Windows, macOS and Linux desktop editions</p>
 
-<p>This policy explains what information Voraelis handles, why, and what choices you have. Voraelis is built to run entirely on your device: it has no account system and no servers of ours. Where a Google or Apple service is involved, we say so plainly below. We do not sell your personal data.</p>
+<p>This policy explains what information Voraelis handles, why, and what choices you have. Voraelis is designed to keep your data on your device: it has no account system and no servers of ours. Where a Google, Apple or Epic Games service is involved, we say so plainly below. We do not sell your personal data.</p>
 
 <h2>1. Summary</h2>
 
@@ -34,7 +34,7 @@
   <li>The game keeps a small playtest log on your device (session lengths, battles played, tutorial completion). It is never uploaded. You can view it as a plain-text report and share it with us yourself if you choose to.</li>
   <li>On Android, you can choose to watch a rewarded video ad served by Google AdMob in exchange for in-game gold. Ads never play unless you tap the ad button yourself. The iOS and desktop editions contain no ads.</li>
   <li>In-app purchases are processed by Google Play Billing on Android and by Apple's App Store on iOS. We never see your payment details. The desktop editions have no real-money purchases.</li>
-  <li>Versus mode connects two devices directly over your own local network. Nothing passes through us.</li>
+  <li>Versus mode connects your device to your rival's: over your own local network, or online through Epic Online Services, which creates an anonymous player identifier for your device. No game traffic passes through us.</li>
   <li>Voraelis contains no analytics, crash-reporting, attribution or social SDKs, no chat and no user-generated content.</li>
 </ul>
 
@@ -67,9 +67,25 @@
 
 <p>Optional purchases (gem and gold packs, the Starter Pack, the Royal Charter and the War Spoils Vault) are handled entirely by the store you installed the game from: Google Play Billing on Android, and Apple's App Store (StoreKit) on iOS. The store processes your payment and holds your payment details. Voraelis receives only a purchase confirmation and the product identifier, which it uses to credit what you bought and to restore purchases on reinstall or on another device signed into the same Google account or Apple ID. A record of purchases is kept in the local save for that purpose and is not shared with anyone other than the store that processed it. The desktop editions have no real-money purchases.</p>
 
-<h2>5. Local multiplayer (Versus mode)</h2>
+<h2>5. Multiplayer (Versus mode)</h2>
 
-<p>Versus mode lets two devices play against each other over the same Wi-Fi or local network. One device hosts and the other joins by entering the host's local IP address and, if the host set one, a room password. The connection is direct between the two devices; no traffic passes through us or any relay server, and the game does not discover or contact devices outside your network. The room password is checked once during the handshake and is never written to disk. The only data exchanged is battle state (unit positions, orders, race choice, series score). Voraelis requests the Android <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions solely for this local connection and for the store and ad services described above.</p>
+<h3>Same Wi-Fi</h3>
+
+<p>Versus mode lets two devices play against each other over the same Wi-Fi or local network. One device hosts and the other joins by entering the host's local IP address and, if the host set one, a room password. This connection is direct between the two devices; no traffic passes through us or any relay server, and a same Wi-Fi match does not contact devices outside your network. The room password is checked once during the handshake and is never written to disk. The only data exchanged is battle state (unit positions, orders, race choice, series score). Voraelis requests the Android <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions solely for Versus mode and for the store and ad services described above.</p>
+
+<h3>Online Versus (Epic Online Services)</h3>
+
+<p>On Android and iOS, the <strong>Quick match</strong>, <strong>Host a room</strong> and <strong>Join a room</strong> options use <strong>Epic Online Services</strong>, provided by Epic Games, Inc., to find your rival and connect you. Nothing is sent to Epic unless you use one of these options.</p>
+
+<ul>
+  <li><strong>Anonymous player identifier.</strong> The first time you play online, the game asks Epic to create an identifier for your device. No Epic account is needed and you are not asked to sign in. The same identifier is reused whenever you play online on that device. It is not linked to your name, email address, or Google or Apple account. It is shown on the Commander screen as your online ID.</li>
+  <li><strong>Device description.</strong> When the identifier is created, the game tells Epic your device's operating system and model name.</li>
+  <li><strong>Match listing.</strong> So that rivals can find each other, the game publishes a short-lived listing on Epic's service with the host's player identifier, the game's network version and, for a private room, its 6-character room code.</li>
+  <li><strong>Battle data.</strong> The same battle state as in a same Wi-Fi match is exchanged between the two players.</li>
+  <li><strong>Network connection.</strong> Epic's service sees your device's IP address when you connect, as any internet service does. Players are connected directly where possible, in which case your rival's device can also see your IP address. Where a direct connection is not possible, Epic relays the traffic between the two players. Connections are encrypted.</li>
+</ul>
+
+<p>Epic processes this information under its own privacy policy: <a href="https://www.epicgames.com/site/en-US/privacypolicy">Epic Games Privacy Policy</a>. The Windows, macOS and Linux editions do not include Epic Online Services and offer same Wi-Fi play only.</p>
 
 <h2>6. Data we do not collect</h2>
 
@@ -90,12 +106,13 @@
     <tr><td>App interactions (ad interactions, Android only)</td><td>Google AdMob</td><td>Yes, with Google</td><td>Advertising, analytics</td></tr>
     <tr><td>Crash logs, diagnostics and performance data about ads (Android only)</td><td>Google AdMob</td><td>Yes, with Google</td><td>Advertising, analytics, app functionality</td></tr>
     <tr><td>Game progress, settings and playtest log</td><td>Stored on your device only</td><td>No</td><td>App functionality</td></tr>
-    <tr><td>Local IP address (Versus mode only)</td><td>Exchanged directly between the two players' devices</td><td>No</td><td>App functionality (local multiplayer)</td></tr>
+    <tr><td>Device or other IDs (anonymous online player identifier), device model (Android and iOS)</td><td>Epic Online Services, on our behalf, only when you play online</td><td>No</td><td>App functionality (online multiplayer)</td></tr>
+    <tr><td>Local IP address (same Wi-Fi Versus only)</td><td>Exchanged directly between the two players' devices</td><td>No</td><td>App functionality (local multiplayer)</td></tr>
   </tbody>
 </table>
 </div>
 
-<p>All data sent to Google's or Apple's services is encrypted in transit. Because we hold no personal data ourselves, the deletion routes are the ones in section 8.</p>
+<p>All data sent to Google's, Apple's and Epic's services is encrypted in transit. Because we hold no personal data ourselves, the deletion routes are the ones in section 8.</p>
 
 <h2>8. Retention and deletion</h2>
 
@@ -103,10 +120,11 @@
   <li><strong>Local save and playtest log:</strong> kept until you clear the app's data or uninstall the game.</li>
   <li><strong>Purchase records:</strong> kept by Google Play or Apple under their own terms; the local copy is deleted with the save.</li>
   <li><strong>Advertising data (Android):</strong> retained by Google under Google's policies; you can reset your advertising ID at any time.</li>
-  <li><strong>Versus mode data:</strong> held in memory only for the duration of the match and discarded when it ends.</li>
+  <li><strong>Versus mode data:</strong> held in memory on the two players' devices only for the duration of the match and discarded when it ends.</li>
+  <li><strong>Anonymous online player identifier:</strong> kept by Epic Games on our behalf. To have it and the data linked to it deleted, email us the online ID shown on the game's Commander screen, and we will delete it with Epic's tools within 30 days. You can also contact Epic directly using the details in its privacy policy.</li>
 </ul>
 
-<p>We hold no data about you that we could delete on request, but if you contact us we will help you find the right Google or Apple control.</p>
+<p>Apart from that identifier, we hold no data about you that we could delete on request, but if you contact us we will help you find the right Google, Apple or Epic control.</p>
 
 <h2>9. Children</h2>
 
@@ -114,11 +132,11 @@
 
 <h2>10. Security</h2>
 
-<p>Communication with Google's and Apple's services uses encrypted (HTTPS) connections. The local save and playtest log are stored in the app's private storage, which other apps cannot read on an unmodified device. Versus mode traffic stays on your local network.</p>
+<p>Communication with Google's, Apple's and Epic's services uses encrypted connections, and online Versus matches are encrypted by Epic Online Services. The local save and playtest log are stored in the app's private storage, which other apps cannot read on an unmodified device. Same Wi-Fi Versus traffic stays on your local network.</p>
 
 <h2>11. International transfers</h2>
 
-<p>Google's and Apple's services may process data on servers outside your country, including the United States. Both maintain safeguards for such transfers as described in their privacy policies.</p>
+<p>Google's, Apple's and Epic Games' services may process data on servers outside your country, including the United States. Each maintains safeguards for such transfers as described in its privacy policy.</p>
 
 <h2>12. Changes to this policy</h2>
 
